@@ -1,12 +1,13 @@
 import Project1 from "../../assets/ProjectsCover/AgriculturalLanding.png";
-import Project2 from "../../assets/ProjectsCover/SummitLandingPage.png";
+import Project2 from "../../assets/ProjectsCover/soumTech.png";
 import Project3 from "../../assets/ProjectsCover/portofolio.png";
-import Project4 from "../../assets/ProjectsCover/prayertimeApp.png";
-import Project5 from "../../assets/ProjectsCover/calculator.png";
+import Project4 from "../../assets/ProjectsCover/SummitLandingPage.png";
+import Project5 from "../../assets/ProjectsCover/prayertimeApp.png";
 import Project6 from "../../assets/ProjectsCover/Awsomebooks.png";
 import Project7 from "../../assets/ProjectsCover/PokemonGallery.png";
 import Project8 from "../../assets/ProjectsCover/uiuxtrustCasestudy.png";
 import Project9 from "../../assets/ProjectsCover/uiuxCaseStudy.png";
+
 
 export const projectsdata = [
   {
@@ -23,15 +24,15 @@ export const projectsdata = [
   {
     id: 2,
     image: Project2,
-    title: "Web Summit Landing Page",
-    category: "HTML & CSS & JS",
+    title: "SoumTech Web Application",
+    category: "Next JS",
     description:
-      "A responsive landing page for a tech conference, built with HTML, CSS, and JavaScript, featuring event details, speaker info, and registration form.",
-    demo: "https://reemmohamedabdelfatah.github.io/EgyptJuniorsProgrammingSummit-Capstone-1/",
-    code: "https://github.com/ReemMohamedAbdelfatah/EgyptJuniorsProgrammingSummit-Capstone-1",
-    hashtags: ["HTML", "Css", "Javascript"],
+      "A modern, bilingual Auctions web application showcasing active auctions, property availability, and the ability to add your own bid.",
+    demo: "https://www.loom.com/share/97d722cc9d6d4a6b851ea05e7573a11a",
+    code: "https://github.com/ReemMohamedAbdelfatah/soumtech-project",
+    hashtags: ["Next JS", "Shadcn UI", "Tailwind"],
   },
-  {
+    {
     id: 3,
     image: Project3,
     title: "Personal Portfolio Website",
@@ -45,24 +46,25 @@ export const projectsdata = [
   {
     id: 4,
     image: Project4,
+    title: "Web Summit Landing Page",
+    category: "HTML & CSS & JS",
+    description:
+      "A responsive landing page for a tech conference, built with HTML, CSS, and JavaScript, featuring event details, speaker info, and registration form.",
+    demo: "https://reemmohamedabdelfatah.github.io/EgyptJuniorsProgrammingSummit-Capstone-1/",
+    code: "https://github.com/ReemMohamedAbdelfatah/EgyptJuniorsProgrammingSummit-Capstone-1",
+    hashtags: ["HTML", "Css", "Javascript"],
+  },
+
+  {
+    id: 5,
+    image: Project5,
     title: "The Prayer Widget Electron application",
     category: "Electron",
     description:
       "a lightweight Windows desktop application built with Electron + Vite that displays Islamic prayer times. It uses the adhan library for accurate prayer time calculations based on user location.",
-    demo: "https://github.com/",
-    code: "https://github.com/",
+    demo: "https://www.behance.net/gallery/247888349/Gamified-Prayer-Widget",
+    code: "https://github.com/ReemMohamedAbdelfatah/prayerwidget",
     hashtags: ["Electron", "Vite", "Electron-Forge"],
-  },
-  {
-    id: 5,
-    image: Project5,
-    title: "Calculator",
-    category: "HTML & CSS & JS",
-    description:
-      "A simplae calculator built with vanilla JavaScript that performs basic arithmetic operations like addition, subtraction, multiplication, and division.",
-    demo: "https://",
-    code: "https://github.com",
-    hashtags: ["JavaScript", "CSS", "HTML"],
   },
   {
     id: 6,
@@ -123,6 +125,9 @@ export const projectsanv = [
   },
   {
     name: "React.js",
+  },
+  {
+    name: "Next JS",
   },
    {
     name: "Electron",
